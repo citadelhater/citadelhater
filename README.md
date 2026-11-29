@@ -1,8 +1,7 @@
 <div align="center">
 
 
-<img width="400" height="300" alt="Image" src="https://github.com/user-attachments/assets/47c2cfcf-05f8-4b8a-909f-e0f6f8f207d4" />
-
+<img width="767" height="426" alt="Screenshot 2026-11-29 2 23 09 PM" src="https://github.com/user-attachments/assets/c8b9deca-02eb-413d-9904-77650d0fbf50" />
 
 <div align="center">
 
